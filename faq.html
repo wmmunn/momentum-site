@@ -95,6 +95,35 @@
   </details>
 
   <details>
+    <summary>Can I play music from a USB stick?</summary>
+    <div class="answer">
+      <p>Yes, and it is part of the free app. Format the stick as FAT32, put your music on it in folders, and plug it into the car. Momentum treats each folder as an album, uses cover images found on the stick, and reads real titles from FLAC and ID3 tags. No server or internet connection is involved.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Can I play with no signal at all?</summary>
+    <div class="answer">
+      <p>With Momentum Pro, yes. Download playlists and albums to the head unit's storage and they play with no server reachable. A storage bar shows what the downloads are using and keeps clear of the vehicle's reserve; remove downloads from the same screen when you want the space back.</p>
+      <p>Pro can also export those downloads to a FAT32 stick. The stick is portable to any car running Momentum that can see the same Plex server. Copies are verified with per-track checksums, and an export resumes if the stick is pulled part way through.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Why don't Sonic stations work on my server?</summary>
+    <div class="answer">
+      <p>Stations use Plex's sonic analysis, which needs two things: a Plex Pass on the server, and the library actually analysed (Plex runs this as a scheduled task; a large library takes a while). Until both are in place, station tiles still work, but they build heuristic mixes rather than sonically matched ones.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I buy Pro?</summary>
+    <div class="answer">
+      <p>Pro is a one-time purchase through Google Play Billing, not a subscription. Pay from your phone using the same Google account the car is signed in with, and the car picks up the entitlement. There is nothing to enter in the car itself.</p>
+    </div>
+  </details>
+
+  <details>
     <summary>Can I use Tailscale, WireGuard, or another VPN to reach my server?</summary>
     <div class="answer">
       <p>Not directly, with one real exception. The car runs a locked system that cannot join a VPN or overlay network, so a server reachable only at a private overlay address (a Tailscale 100.x address, a WireGuard peer, ZeroTier) will not work from the vehicle, even though it works from your phone with the VPN app installed.</p>
