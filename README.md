@@ -13,6 +13,9 @@ Edit a file, commit, push; Pages redeploys automatically in about a minute.
 - `faq.html` — help / troubleshooting answers (expand from real support cases)
 - `style.css` — shared stylesheet (dark + gold, matches the app)
 - `CNAME` — tells GitHub Pages to serve at momentumcar.app (do not delete)
+- `momentum-poster.jpg`, `momentum-flyer.pdf` — share assets, not linked from any
+  page. Served at https://momentumcar.app/momentum-poster.jpg and
+  https://momentumcar.app/momentum-flyer.pdf for embedding in forum posts.
 
 ## Publishing (one-time setup)
 
