@@ -31,6 +31,16 @@
     <a class="btn secondary" href="setup.html">Check the requirements first</a>
   </p>
 
+  <div class="promo">
+    <video id="promo-video" muted loop playsinline preload="metadata" width="1920" height="1080"
+           poster="video/momentum_promo_poster.jpg" aria-label="Momentum promo video: Plex music for cars">
+      <source src="video/momentum_promo_av1.mp4" type='video/mp4; codecs="av01.0.09M.08, opus"'>
+      <source src="video/momentum_promo_h264.mp4" type="video/mp4">
+    </video>
+    <button type="button" id="promo-sound" class="promo-sound" aria-pressed="false">Sound on</button>
+  </div>
+  <script src="promo.js" defer></script>
+
   <img class="shot" src="images/now-playing.webp" alt="Momentum's Now Playing screen on an Android Automotive display: album art, track title, and playback controls" width="1408" height="792">
 
   <h2>What Momentum does</h2>
@@ -39,8 +49,8 @@
     <li>Streams over home Wi-Fi or the car's own LTE, with automatic server discovery that reconnects as your car moves between networks. Any server your Plex account can reach, including ones friends have shared with you.</li>
     <li>Built for coverage gaps: retries, hold-and-recover, relay-to-direct upgrade mid-track, and server address changes handled without losing your place.</li>
     <li>Browse your library by playlists, artists, albums, or genres, with real art and alphabet grouping. Library changes on the server show up without restarting the app. Typed search when parked.</li>
-    <li>Voice control: "Hey Google, play [song]", or an artist, album, playlist, or genre.</li>
-    <li>Shuffle, repeat, a live Playing Next queue, and resume where you left off across ignition cycles.</li>
+    <li>Voice control: "Hey Google, play [song] on Momentum", or an artist, album, playlist, or genre.</li>
+    <li>Shuffle, repeat, and a live Playing Next queue.</li>
     <li>Play a FAT32 USB stick plugged into the car: folders as albums, covers from the stick, real titles from FLAC and ID3 tags.</li>
     <li>Driving-safety gating built for AAOS: browsing and search lock while moving; playback and voice stay available.</li>
   </ul>
@@ -58,6 +68,7 @@
     <li><strong>Crossfade</strong> — two independent decoders with real overlap, 2 to 12 second presets. Tracks from the same album still play gapless, so records flow the way they were sequenced. Direct-play tracks only.</li>
     <li><strong>Two servers at once</strong> — pair a second Plex server, browse both from the car, and move playback between them without stopping the music.</li>
     <li><strong>Sonic stations</strong> — build a station from whatever is playing, with the similarity range and length under your control. Needs Plex Pass and an analysed library; heuristic mixes otherwise.</li>
+    <li><strong>Style Radio</strong> — one-shot playlists generated from your own library, by style.</li>
   </ul>
 
   <img class="shot" src="images/sonic-stations.webp" alt="Sonic Style Station tiles in the Genres view: Alt-Country, Boogie Rock, Slide Guitar Blues, Southern Rock" width="1408" height="792" loading="lazy">

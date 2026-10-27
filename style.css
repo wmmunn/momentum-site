@@ -165,3 +165,28 @@ footer {
 .footer-inner { max-width: var(--max-width); margin: 0 auto; }
 footer a { color: var(--text-dim); }
 footer a:hover { color: var(--gold); }
+
+/* Promo video (landing page): framed like the screenshots, sound toggle in the corner */
+.promo {
+  position: relative;
+  margin: 1.5rem 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+}
+.promo video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.promo-sound {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  padding: 0.35rem 0.85rem;
+  font: 600 0.8rem/1.2 "Poppins", system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+  background: rgba(18, 18, 18, 0.7);
+  border: 1px solid var(--gold-dim);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.promo-sound:hover { background: rgba(18, 18, 18, 0.9); }
