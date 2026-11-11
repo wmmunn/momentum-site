@@ -8,10 +8,13 @@ Edit a file, commit, push; Pages redeploys automatically in about a minute.
 
 ## Files
 
-- `index.html` — landing page (the pitch; store listing links here)
+- `index.html` — landing page (the pitch; store listing links here). Uses `<main class="landing">`
+  and the landing-only section at the end of `style.css`; the other pages use the plain text layout.
 - `setup.html` — requirements + the two-minute reachability test (content moved off the Play listing)
 - `faq.html` — help / troubleshooting answers (expand from real support cases)
 - `style.css` — shared stylesheet (dark + gold, matches the app)
+- `images/` — app screenshots, cropped to the app area at 1408x600 (system status bar
+  and volume dock removed). Crop new captures the same way before adding them.
 - `CNAME` — tells GitHub Pages to serve at momentumcar.app (do not delete)
 - `momentum-poster.jpg`, `momentum-flyer.pdf` — share assets, not linked from any
   page. Served at https://momentumcar.app/momentum-poster.jpg and

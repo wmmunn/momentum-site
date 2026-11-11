@@ -22,65 +22,176 @@
   </div>
 </header>
 
-<main>
-  <h1>Your Plex music library, playing natively in your car.</h1>
-  <p class="lede">No phone, no cables, no projection. Momentum signs in with your Plex account and streams your own library straight to your Android Automotive OS vehicle, in full quality.</p>
+<main class="landing">
 
-  <p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.williammunn.aaos.momentum">Get it on Google Play</a>
-    <a class="btn secondary" href="setup.html">Check the requirements first</a>
-  </p>
+  <!-- Hero -->
+  <section class="wrap hero">
+    <div class="hero-copy">
+      <p class="eyebrow">For Android Automotive OS</p>
+      <h1>Your Plex music library, playing natively in your car.</h1>
+      <p class="lede">No phone, no cables, no projection. Momentum signs in with your Plex account and streams your own library straight to the car, in full quality.</p>
+      <p class="btn-row">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.williammunn.aaos.momentum">Get it on Google Play</a>
+        <a class="btn secondary" href="setup.html">Check the requirements</a>
+      </p>
+      <p class="hero-note">Free to use. Pro is a one-time purchase, no subscription.</p>
+    </div>
+    <div class="hero-media">
+      <img class="shot" src="images/now-playing.webp" alt="Momentum's Now Playing screen: album art, track title, and playback controls" width="1408" height="600">
+    </div>
+  </section>
 
-  <div class="promo">
-    <video id="promo-video" muted loop playsinline preload="metadata" width="1920" height="1080"
-           poster="video/momentum_promo_poster.jpg" aria-label="Momentum promo video: Plex music for cars">
-      <source src="video/momentum_promo_av1.mp4" type='video/mp4; codecs="av01.0.09M.08, opus"'>
-      <source src="video/momentum_promo_h264.mp4" type="video/mp4">
-    </video>
-    <button type="button" id="promo-sound" class="promo-sound" aria-pressed="false">Sound on</button>
-  </div>
-  <script src="promo.js" defer></script>
-
-  <img class="shot" src="images/now-playing.webp" alt="Momentum's Now Playing screen on an Android Automotive display: album art, track title, and playback controls" width="1408" height="792">
-
-  <h2>What Momentum does</h2>
-  <ul>
-    <li>Direct-play streaming that leaves your files untouched. Full-quality FLAC arrives as FLAC. Your music is never needlessly transcoded. When the link cannot carry the file (Plex Relay's bandwidth cap, a weak cellular stretch), Momentum falls back to a converted stream instead of stopping, and returns to direct play when it can.</li>
-    <li>Streams over home Wi-Fi or the car's own LTE, with automatic server discovery that reconnects as your car moves between networks. Any server your Plex account can reach, including ones friends have shared with you.</li>
-    <li>Built for coverage gaps: retries, hold-and-recover, relay-to-direct upgrade mid-track, and server address changes handled without losing your place.</li>
-    <li>Browse your library by playlists, artists, albums, or genres, with real art and alphabet grouping. Library changes on the server show up without restarting the app. Typed search when parked.</li>
-    <li>Voice control: "Hey Google, play [song] on Momentum", or an artist, album, playlist, or genre.</li>
-    <li>Shuffle, repeat, and a live Playing Next queue.</li>
-    <li>Play a FAT32 USB stick plugged into the car: folders as albums, covers from the stick, real titles from FLAC and ID3 tags.</li>
-    <li>Driving-safety gating built for AAOS: browsing and search lock while moving; playback and voice stay available.</li>
-  </ul>
-
-  <div class="shot-row">
-    <img class="shot" src="images/browse-playlists.webp" alt="Browsing playlists in the car: a grid of playlist tiles built from real album art" width="1408" height="792" loading="lazy">
-    <img class="shot" src="images/browse-artists.webp" alt="Browsing artists in the car: a grid of artist portraits with a track playing in the mini player" width="1408" height="792" loading="lazy">
-  </div>
-
-  <h2>Momentum Pro</h2>
-  <p>Everything above is free and stays free. Pro is a one-time Play Billing purchase made from your phone, no subscription, that adds:</p>
-  <ul>
-    <li><strong>Offline content</strong> — download playlists and albums to head-unit storage and play with no server at all. A storage bar respects the vehicle's reserve; remove downloads whenever you need the space back.</li>
-    <li><strong>USB export</strong> — put the same downloads on a FAT32 stick, portable to any car running Momentum that can see the same server. Downloads are verified with per-track checksums and resume if the stick is pulled mid-copy.</li>
-    <li><strong>Crossfade</strong> — two independent decoders with real overlap, 2 to 12 second presets. Tracks from the same album still play gapless, so records flow the way they were sequenced. Direct-play tracks only.</li>
-    <li><strong>Two servers at once</strong> — pair a second Plex server, browse both from the car, and move playback between them without stopping the music.</li>
-    <li><strong>Sonic stations</strong> — build a station from whatever is playing, with the similarity range and length under your control. Needs Plex Pass and an analysed library; heuristic mixes otherwise.</li>
-    <li><strong>Style Radio</strong> — one-shot playlists generated from your own library, by style.</li>
-  </ul>
-
-  <img class="shot" src="images/sonic-stations.webp" alt="Sonic Style Station tiles in the Genres view: Alt-Country, Boogie Rock, Slide Guitar Blues, Southern Rock" width="1408" height="792" loading="lazy">
-
-  <div class="shot-row">
-    <img class="shot" src="images/crossfade-settings.webp" alt="Crossfade settings: on/off, same-album gapless, and fade length slider" width="1408" height="792" loading="lazy">
-    <img class="shot" src="images/station-tuning.webp" alt="Station Tuning settings: match distance and station length sliders" width="1408" height="792" loading="lazy">
+  <!-- Three short facts -->
+  <div class="strip">
+    <div class="wrap">
+      <div class="strip-item">
+        <strong>Direct play</strong>
+        <span>FLAC arrives as FLAC</span>
+      </div>
+      <div class="strip-item">
+        <strong>Wi-Fi or the car's own LTE</strong>
+        <span>Reconnects as you move between networks</span>
+      </div>
+      <div class="strip-item">
+        <strong>Any car with Google built-in</strong>
+        <span>Runs on Android Automotive OS</span>
+      </div>
+    </div>
   </div>
 
-  <div class="callout">
-    <strong>One thing to check before installing:</strong> your car streams over the internet, so your Plex server must be reachable from outside your home network. The two-minute test and the full requirements are on the <a href="setup.html">Before You Install</a> page.
-  </div>
+  <!-- Promo video (behaviour lives in promo.js) -->
+  <section class="wrap section">
+    <div class="promo">
+      <video id="promo-video" muted loop playsinline preload="metadata" width="1920" height="1080"
+             poster="video/momentum_promo_poster.jpg" aria-label="Momentum promo video: Plex music for cars">
+        <source src="video/momentum_promo_av1.mp4" type='video/mp4; codecs="av01.0.09M.08, opus"'>
+        <source src="video/momentum_promo_h264.mp4" type="video/mp4">
+      </video>
+      <button type="button" id="promo-sound" class="promo-sound" aria-pressed="false">Sound on</button>
+    </div>
+    <script src="promo.js" defer></script>
+  </section>
+
+  <!-- Free features -->
+  <section class="wrap section" id="features">
+    <div class="section-head">
+      <p class="eyebrow">Free features</p>
+      <h2>What Momentum does</h2>
+      <p>Everything in this section is free and stays free.</p>
+    </div>
+    <ul class="features">
+      <li class="feature">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 14v-4M8 17V7M12 20V4M16 17V7M20 14v-4"/></svg>
+        <h3>Direct play, full quality</h3>
+        <p>Your files arrive untouched. Momentum only converts a stream when the link cannot carry the file, then returns to direct play.</p>
+      </li>
+      <li class="feature">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="0.8"/></svg>
+        <h3>Wi-Fi or the car's LTE</h3>
+        <p>Finds any server your Plex account can reach, including shared ones, and reconnects as the car changes networks.</p>
+      </li>
+      <li class="feature">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg>
+        <h3>Built for coverage gaps</h3>
+        <p>Retries, holds and recovers through weak signal and server address changes without losing your place.</p>
+      </li>
+      <li class="feature">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>
+        <h3>Browse your way</h3>
+        <p>Playlists, artists, albums or genres, with real art and alphabet grouping. Typed search when parked.</p>
+      </li>
+      <li class="feature">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg>
+        <h3>Voice control</h3>
+        <p>"Hey Google, play [song] on Momentum", or ask for an artist, album, playlist or genre.</p>
+      </li>
+      <li class="feature">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h11M4 11h11M4 16h7"/><path d="M16 14.5v6l5-3z"/></svg>
+        <h3>Playing Next queue</h3>
+        <p>Shuffle, repeat and a live queue of what is coming up.</p>
+      </li>
+      <li class="feature">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="9" width="12" height="12" rx="2"/><path d="M9 9V3h6v6M11 6h.01M13 6h.01"/></svg>
+        <h3>USB stick playback</h3>
+        <p>Plug in a FAT32 stick. Folders become albums, with covers from the stick and real titles from the tags.</p>
+      </li>
+      <li class="feature">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>
+        <h3>Safe while driving</h3>
+        <p>Browsing and search lock while the car is moving. Playback and voice stay available.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Library screenshot beside text -->
+  <section class="wrap section split">
+    <div class="split-media">
+      <img class="shot" src="images/browse-playlists.webp" alt="Browsing playlists in the car: a grid of playlist tiles built from real album art" width="1408" height="600" loading="lazy">
+    </div>
+    <div class="split-copy">
+      <h2>Your whole library, laid out for a car screen</h2>
+      <p>Large art, four tabs and an alphabet rail. Changes on the server show up without restarting the app.</p>
+    </div>
+  </section>
+
+  <!-- Momentum Pro -->
+  <section class="wrap section" id="pro">
+    <div class="pro">
+      <div class="pro-head">
+        <div class="section-head">
+          <p class="eyebrow">Momentum Pro</p>
+          <h2>Take the music past the signal</h2>
+          <p>A one-time Play Billing purchase made from your phone. No subscription.</p>
+        </div>
+        <div class="price">
+          <strong>$19.99</strong>
+          <span>USD, one time</span>
+        </div>
+      </div>
+      <ul class="pro-list">
+        <li>
+          <h3>Offline content</h3>
+          <p>Download playlists and albums to the head unit and play with no server at all.</p>
+        </li>
+        <li>
+          <h3>USB export</h3>
+          <p>Put the same downloads on a FAT32 stick, verified per track and resumable.</p>
+        </li>
+        <li>
+          <h3>Crossfade</h3>
+          <p>Real overlap from 2 to 12 seconds. Tracks from the same album still play gapless. Direct-play tracks only.</p>
+        </li>
+        <li>
+          <h3>Two servers at once</h3>
+          <p>Browse both from the car and move playback between them without stopping the music.</p>
+        </li>
+        <li>
+          <h3>Sonic stations</h3>
+          <p>Build a station from whatever is playing. Needs Plex Pass and an analysed library; heuristic mixes otherwise.</p>
+        </li>
+        <li>
+          <h3>Style Radio</h3>
+          <p>One-shot playlists generated from your own library, by style.</p>
+        </li>
+      </ul>
+      <figure>
+        <img class="shot" src="images/sonic-stations.webp" alt="Sonic Style Station tiles in the Genres view: Alt-Country, Boogie Rock, Slide Guitar Blues, Southern Rock" width="1408" height="600" loading="lazy">
+        <figcaption>Style Radio stations on the Genres tab</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Check before installing -->
+  <section class="wrap section">
+    <div class="cta">
+      <div class="cta-copy">
+        <h2>One thing to check before installing</h2>
+        <p>Your car streams over the internet, so your Plex server must be reachable from outside your home network. The test takes two minutes.</p>
+      </div>
+      <a class="btn secondary" href="setup.html">Run the two-minute test</a>
+    </div>
+  </section>
+
 </main>
 
 <footer>
